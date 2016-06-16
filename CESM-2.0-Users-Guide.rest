@@ -17,11 +17,16 @@ Contents:
    :maxdepth: 2
 
 1. Introduction
+
 - How To Use This Document
+
 -- CESM Model Version Naming Conventions
+
 - CESM Overview
+
 -- CESM Software/Operating System Prerequisites
 -- CESM Components
+
 CESM Component Sets
 CESM Grids
 CESM Machines

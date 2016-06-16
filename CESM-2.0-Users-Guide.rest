@@ -7,7 +7,8 @@
 Welcome to CESM2.0 Users Guide documentation!
 ==============================================
 :Authors: 
-    NCAR CESM Software Engineering Group
+    NCAR - CESM Software Engineering Group
+:Version: 0.1.0
 
 Contents:
 ---------

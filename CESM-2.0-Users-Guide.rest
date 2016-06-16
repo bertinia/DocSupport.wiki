@@ -137,11 +137,10 @@ Contents:
 - Additional Troubleshooting Information
 
 Glossary
----------
 
 List of Tables
 --------------
-1-1. Recommmended Software Package Versions by Machine
-2-1. Result of invoking create_newcase
-2-2. Result of calling cesm_setup
+- 1-1. Recommmended Software Package Versions by Machine
+- 2-1. Result of invoking create_newcase
+- 2-2. Result of calling cesm_setup
 

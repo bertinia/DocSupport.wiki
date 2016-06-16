@@ -1,17 +1,21 @@
+.. CESM2.0_UsersGuide documentation master file, created by
+   sphinx-quickstart on Wed Jun 15 18:10:18 2016.
+   You can adapt this file completely to your liking, but it should at least
+   contain the root `toctree` directive.
+
+Welcome to CESM2.0 Users Guide documentation!
+==============================================
+
+Contents:
 
 .. toctree::
-   :maxdepth: 3
-   :titlesonly:
-   :glob:
+   :maxdepth: 2
 
 
-   bookinfo.rst
-   introduction.rst
-   createcase.rst
-   buildcase.rst
-   runcase.rst
-   porting.rst
-   usecases.rst
-   testing.rst
-   troubleshoot.rst
-   glossary.rst
+
+Indices and tables
+==================
+
+* :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`

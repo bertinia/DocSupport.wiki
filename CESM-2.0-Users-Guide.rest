@@ -93,7 +93,7 @@ Contents:
 - Step 2: Enabling out-of-the box capability for your machine
 - Step 3: Port Validation
 
-6. Use Cases and FAQs
+**6. Use Cases and FAQs**
 
 - BASICS: A basic example
 - BASICS: How do I set up a branch or hybrid run?

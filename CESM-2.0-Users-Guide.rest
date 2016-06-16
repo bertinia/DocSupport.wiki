@@ -39,7 +39,7 @@ Contents:
 
 - Quick Start (CESM Workflow)
 
-2. Creating and Setting Up A Case
+**2. Creating and Setting Up A Case**
 
 - How to create a new case
 
@@ -56,7 +56,7 @@ Contents:
 - Modifying an xml file
 - Cloning a case (Experts only)
 
-3. Building CESM
+**3. Building CESM**
 
 - How do I build my model?
 - Input data
@@ -65,7 +65,7 @@ Contents:
   - Using the input data server
   - Rebuilding the model
 
-4. Running CESM
+**4. Running CESM**
 
 - Customizing runtime settings
   - Controlling starting, stopping and restarting a run
@@ -86,7 +86,7 @@ Contents:
 
 - Testing a case
 
-5. Porting and Validating CESM on a new platform
+**5. Porting and Validating CESM on a new platform**
 
 - Porting Overview
 - Step 1: Use create_newcase with a userdefined machine name
@@ -121,7 +121,7 @@ Contents:
 - EXPERTS: How do I carry out data assimilation using CAM and DART?
 - EXPERTS: How do I add a new CESM model component?
 
-7. CESM Testing
+**7. CESM Testing**
 
 - Testing overview
 - Using create_production_test
@@ -129,14 +129,14 @@ Contents:
 - Using create_test
 - Debugging Tests That Fail
 
-8. Troubleshooting
+**8. Troubleshooting**
 
 - Troubleshooting create_newcase
 - Troubleshooting job submission problems
 - Troubleshooting runtime problems
 - Additional Troubleshooting Information
 
-Glossary
+**Glossary**
 
 List of Tables
 --------------
